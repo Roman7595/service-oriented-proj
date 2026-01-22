@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/notification-service/simple-notification-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/notification-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/price-service/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/price-service/target/generated-sources/protobuf/grpc-java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/price-service/target/generated-sources/protobuf/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/restImplementation/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/restImplementation/target/generated-sources/protobuf/grpc-java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/restImplementation/target/generated-sources/protobuf/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/restInterface/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ticketAudit/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ticketsEvent/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ticketsEvent/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/ws/src/main/java" charset="UTF-8" />
+  </component>
+</project>

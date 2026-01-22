@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+option java_multiple_files = true;
+option java_package = "grpc.demo";
+
+service PriceService {
+  rpc CalculateTicketPrice (TicketPriceRequest) returns (TicketPriceResponse) {}
+}
+
+message TicketPriceRequest {
+  int64 user_id = 1;
+  string departureLocation = 2;
+  string departureTime = 3;
+  string destinationLocation = 4;
+  string destinationTime = 5;
+}
+
+message TicketPriceResponse {
+  int64 user_id = 1;
+  float price = 2;
+}

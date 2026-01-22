@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="ticketsEvent:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/ticketsEvent_jar</output-path>
+    <root id="archive" name="ticketsEvent.jar">
+      <element id="module-output" name="ticketsEvent" />
+    </root>
+  </artifact>
+</component>

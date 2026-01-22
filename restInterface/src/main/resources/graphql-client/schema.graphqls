@@ -1,0 +1,65 @@
+type Ticket {
+    id: ID!
+    number : Int
+    status : Status
+    flight: Flight
+}
+
+enum Status {
+    CREATED
+    PRICED
+    PAID
+    EXPIRED
+}
+
+type Flight {x
+    id: ID!
+    longRegistration : Int
+    departureLocation : String
+    departureTime: String
+    destinationLocation : String
+    destinationTime : String
+}
+
+
+type TicketPage {
+    content: [Ticket]
+    pageNumber: Int
+    pageSize: Int
+    totalElements: Int
+    totalPages: Int
+    last: Boolean
+}
+
+type FlightPage {
+    content: [Flight]
+    pageNumber: Int
+    pageSize: Int
+    totalElements: Int
+    totalPages: Int
+    last: Boolean
+}
+
+type Query {
+    ticketById(id: ID!): Ticket
+    flights(page: Int = 0, size: Int = 10): FlightPage
+    flightById(id: ID!): Flight
+    tickets(page: Int = 0, size: Int = 10): TicketPage
+}
+
+input TicketInput {
+     number : Int!
+     flightId : ID!
+}
+input FlightInput {
+    longRegistration : Int!
+    departureLocation : String!
+    departureTime : String!
+    destinationLocation : String!
+    destinationTime : String!
+}
+
+type Mutation {
+    createTicket(input: TicketInput!): Ticket
+    createFlight(input: FlightInput!): Flight
+}

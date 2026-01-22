@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="ticketAudit" />
+        <module name="analytics-service" />
+        <module name="ticketsEvent" />
+        <module name="restImplementation" />
+        <module name="ws" />
+        <module name="restInterface" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="notification-service" target="21" />
+      <module name="simple-notification-service" target="21" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="analytics-service" options="-parameters" />
+      <module name="notification-service" options="-parameters" />
+      <module name="restImplementation" options="-parameters" />
+      <module name="restInterface" options="-parameters" />
+      <module name="simple-notification-service" options="-parameters" />
+      <module name="ticketAudit" options="-parameters" />
+      <module name="ws" options="-parameters" />
+    </option>
+  </component>
+</project>
